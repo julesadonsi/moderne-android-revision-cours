@@ -166,7 +166,7 @@ fun DemoScreen(
             }
         }
 
-        items(state.items, key = {it.id}) { item ->
+        items(state.items.reversed(), key = {it.id}) { item ->
             ItemRow(item = item, onRemove = { onRemoveItem(item) })
         }
 
